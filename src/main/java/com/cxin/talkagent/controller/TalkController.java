@@ -16,4 +16,9 @@ public class TalkController {
     public String chat(String question) {
         return tjcTalkAgentService.chat(question);
     }
+
+    @GetMapping("/chatWithTjcStream")
+    public void chatStream(String question) {
+        tjcTalkAgentService.chatStream(question);
+    }
 }
