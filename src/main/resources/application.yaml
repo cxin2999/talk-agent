@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: talk-agent
+  profiles:
+    active: local
+server:
+  port: 8678
+  servlet:
+    context-path: /api
